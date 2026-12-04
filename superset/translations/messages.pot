@@ -8405,6 +8405,9 @@ msgstr ""
 msgid "Ignore time"
 msgstr ""
 
+msgid "Ignore unrecognized fields and import the rest"
+msgstr ""
+
 msgid "Image (PNG) embedded in email"
 msgstr ""
 
@@ -8458,6 +8461,10 @@ msgid "Import themes"
 msgstr ""
 
 msgid "Imported"
+msgstr ""
+
+#, python-format
+msgid "Imported, but skipped fields not recognized by this version of Superset: %s"
 msgstr ""
 
 msgid "In"
@@ -16895,6 +16902,9 @@ msgid "This field is used as a unique identifier to attach the calculated dimens
 msgstr ""
 
 msgid "This field is used as a unique identifier to attach the metric to charts. It is also used as the alias in the SQL query."
+msgstr ""
+
+msgid "This file contains fields this version of Superset does not recognize"
 msgstr ""
 
 msgid "This file is not a supported dashboard export. Re-export the dashboard from a compatible Superset version, then retry with the new ZIP file."
